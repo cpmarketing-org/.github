@@ -1,8 +1,5 @@
 <a href="https://www.cpmarketing.com.br">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.png">
-    <img src="assets/capa-claro.png" alt="CP Marketing Digital & Podcast" width="100%">
-  </picture>
+  <img src="assets/capa.png" alt="CP Marketing Digital & Podcast" width="100%">
 </a>
 
 ## Marketing, gestão e comercial em uma engrenagem só.
